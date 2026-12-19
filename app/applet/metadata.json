@@ -1,0 +1,6 @@
+{
+  "name": "Birgunj Darpan Post Maker",
+  "description": "Create professional news posts for Birgunj Darpan with custom headlines, logos, and aspect ratios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
